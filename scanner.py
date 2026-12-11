@@ -489,7 +489,7 @@ def save_state(state):
 
 def scan_symbol(symbol, state):
     df = candles(symbol, "Min15", 900)
-    htf = candles(symbol, "Hour1", 3600)
+    htf = candles(symbol, "Min60", 3600)
 
     if len(df) < 100 or len(htf) < 60:
         return
