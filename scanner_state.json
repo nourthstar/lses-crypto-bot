@@ -130,20 +130,9 @@
     "trade": null
   },
   "SNXX_USDT": {
-    "last": 1797544800,
+    "last": 1797545700,
     "last_entry": 1797542100,
-    "trade": {
-      "side": 1,
-      "score": 70,
-      "entry": 17.21,
-      "sl": 16.531889766630627,
-      "tp1": 17.888110233369375,
-      "tp2": 18.227165350054065,
-      "tp3": 18.90527558342344,
-      "tp1_hit": false,
-      "tp2_hit": false,
-      "tp3_hit": false
-    }
+    "trade": null
   },
   "INTCSTOCK_USDT": {
     "last": 1797545700,
