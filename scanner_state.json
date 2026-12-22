@@ -1,6 +1,6 @@
 {
   "BTC_USDT": {
-    "last": 1797935400,
+    "last": 1797936300,
     "last_entry": 1797931800,
     "trade": {
       "side": -1,
@@ -16,12 +16,12 @@
     }
   },
   "SOXL_USDT": {
-    "last": 1797935400,
+    "last": 1797936300,
     "last_entry": 1797858000,
     "trade": null
   },
   "ZEC_USDT": {
-    "last": 1797935400,
+    "last": 1797936300,
     "last_entry": 1797907500,
     "trade": {
       "side": -1,
@@ -37,22 +37,22 @@
     }
   },
   "ETH_USDT": {
-    "last": 1797935400,
+    "last": 1797936300,
     "last_entry": 1797904800,
     "trade": null
   },
   "SOL_USDT": {
-    "last": 1797935400,
+    "last": 1797936300,
     "last_entry": 1797899400,
     "trade": null
   },
   "XAU_USDT": {
-    "last": 1797935400,
+    "last": 1797936300,
     "last_entry": 1797852600,
     "trade": null
   },
   "SILVER_USDT": {
-    "last": 1797935400,
+    "last": 1797936300,
     "last_entry": 1797822900,
     "trade": null
   },
@@ -133,7 +133,7 @@
     "trade": null
   },
   "ANTHROPIC_USDT": {
-    "last": 1797935400,
+    "last": 1797936300,
     "last_entry": 1797899400,
     "trade": {
       "side": -1,
