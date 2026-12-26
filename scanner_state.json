@@ -1,6 +1,6 @@
 {
   "BTC_USDT": {
-    "last": 1798291800,
+    "last": 1798292700,
     "last_entry": 1798230600,
     "trade": null
   },
@@ -21,17 +21,17 @@
     }
   },
   "ZEC_USDT": {
-    "last": 1798291800,
+    "last": 1798292700,
     "last_entry": 1798257600,
     "trade": null
   },
   "ETH_USDT": {
-    "last": 1798291800,
+    "last": 1798292700,
     "last_entry": 1798137900,
     "trade": null
   },
   "SOL_USDT": {
-    "last": 1798291800,
+    "last": 1798292700,
     "last_entry": 1798278300,
     "trade": null
   },
@@ -115,7 +115,7 @@
     "trade": null
   },
   "XRP_USDT": {
-    "last": 1798291800,
+    "last": 1798292700,
     "last_entry": 1798290900,
     "trade": {
       "side": -1,
@@ -188,7 +188,7 @@
     }
   },
   "ANTHROPIC_USDT": {
-    "last": 1798291800,
+    "last": 1798292700,
     "last_entry": 1798169400,
     "trade": {
       "side": 1,
@@ -264,7 +264,7 @@
     "trade": null
   },
   "PEPE_USDT": {
-    "last": 1798291800,
+    "last": 1798292700,
     "last_entry": 1798170300,
     "trade": null
   },
@@ -316,12 +316,12 @@
     "trade": null
   },
   "GOOGLSTOCK_USDT": {
-    "last": 1798275600,
+    "last": 1798292700,
     "last_entry": 1798251300,
     "trade": null
   },
   "SUI_USDT": {
-    "last": 1798291800,
+    "last": 1798292700,
     "last_entry": 1798220700,
     "trade": null
   },
@@ -376,20 +376,9 @@
     "trade": null
   },
   "TAO_USDT": {
-    "last": 1798291800,
+    "last": 1798292700,
     "last_entry": 1798262100,
-    "trade": {
-      "side": 1,
-      "score": 70,
-      "entry": 172.74,
-      "sl": 170.18577684593163,
-      "tp1": 175.2942231540684,
-      "tp2": 176.5713347311026,
-      "tp3": 179.125557885171,
-      "tp1_hit": true,
-      "tp2_hit": true,
-      "tp3_hit": false
-    }
+    "trade": null
   },
   "AT_USDT": {
     "last": 1798292700,
