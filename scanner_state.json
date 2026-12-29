@@ -1,27 +1,16 @@
 {
   "BTC_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1798491600,
     "trade": null
   },
   "SOXL_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1798542900,
-    "trade": {
-      "side": 1,
-      "score": 70,
-      "entry": 38.58,
-      "sl": 38.2542048359982,
-      "tp1": 38.905795164001795,
-      "tp2": 39.06869274600269,
-      "tp3": 39.394487910004486,
-      "tp1_hit": false,
-      "tp2_hit": false,
-      "tp3_hit": false
-    }
+    "trade": null
   },
   "ZEC_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1798531200,
     "trade": {
       "side": 1,
@@ -37,12 +26,12 @@
     }
   },
   "ETH_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1798501500,
     "trade": null
   },
   "SOL_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1798543800,
     "trade": {
       "side": 1,
@@ -58,63 +47,52 @@
     }
   },
   "XAU_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1798530300,
     "trade": null
   },
   "SILVER_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1798507800,
     "trade": null
   },
   "MUSTOCK_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1798530300,
-    "trade": {
-      "side": -1,
-      "score": 65,
-      "entry": 750.67,
-      "sl": 754.0349751208688,
-      "tp1": 747.3050248791311,
-      "tp2": 745.6225373186967,
-      "tp3": 742.2575621978278,
-      "tp1_hit": true,
-      "tp2_hit": true,
-      "tp3_hit": false
-    }
+    "trade": null
   },
   "SKHYNIXSTOCK_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1798537500,
     "trade": null
   },
   "NVIDIA_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1798470900,
     "trade": null
   },
   "USOIL_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1798524900,
     "trade": null
   },
   "SNDKSTOCK_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1798471800,
     "trade": null
   },
   "XRP_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1798519500,
     "trade": null
   },
   "XAUT_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1798507800,
     "trade": null
   },
   "TESLA_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1798523100,
     "trade": null
   },
@@ -124,58 +102,47 @@
     "trade": null
   },
   "SOXS_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1798542900,
-    "trade": {
-      "side": -1,
-      "score": 70,
-      "entry": 36.92,
-      "sl": 37.21830727115617,
-      "tp1": 36.62169272884383,
-      "tp2": 36.47253909326575,
-      "tp3": 36.17423182210958,
-      "tp1_hit": false,
-      "tp2_hit": false,
-      "tp3_hit": false
-    }
+    "trade": null
   },
   "SKHYSTOCK_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1798537500,
     "trade": null
   },
   "CRCLSTOCK_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1798519500,
     "trade": null
   },
   "UKOIL_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1798526700,
     "trade": null
   },
   "ANTHROPIC_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1798522200,
     "trade": null
   },
   "SPCXSTOCK_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1798398000,
     "trade": null
   },
   "KORU_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1798487100,
     "trade": null
   },
   "WLD_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1798502400,
     "trade": null
   },
   "SPY_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1798535700,
     "trade": null
   },
@@ -185,33 +152,22 @@
     "trade": null
   },
   "SNXX_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1798471800,
     "trade": null
   },
   "INTCSTOCK_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1798539300,
     "trade": null
   },
   "SAMSUNGSTOCK_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1798522200,
-    "trade": {
-      "side": -1,
-      "score": 65,
-      "entry": 135.97,
-      "sl": 136.6848027130509,
-      "tp1": 135.25519728694908,
-      "tp2": 134.89779593042363,
-      "tp3": 134.1829932173727,
-      "tp1_hit": true,
-      "tp2_hit": true,
-      "tp3_hit": false
-    }
+    "trade": null
   },
   "MUU_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1798516800,
     "trade": {
       "side": -1,
@@ -227,7 +183,7 @@
     }
   },
   "HYPE_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1798501500,
     "trade": null
   },
@@ -237,12 +193,12 @@
     "trade": null
   },
   "QQQSTOCK_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1798458300,
     "trade": null
   },
   "PEPE_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1798533000,
     "trade": {
       "side": 1,
@@ -258,12 +214,12 @@
     }
   },
   "LINK_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1798381800,
     "trade": null
   },
   "BTW_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1798533900,
     "trade": {
       "side": -1,
@@ -284,12 +240,12 @@
     "trade": null
   },
   "NEAR_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1798471800,
     "trade": null
   },
   "NAS100_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1798424100,
     "trade": null
   },
@@ -299,7 +255,7 @@
     "trade": null
   },
   "SUI_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1798355700,
     "trade": null
   },
@@ -329,7 +285,7 @@
     "trade": null
   },
   "STRK_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1798506900,
     "trade": null
   },
@@ -349,12 +305,12 @@
     "trade": null
   },
   "DOGE_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1798503300,
     "trade": null
   },
   "TAO_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1798501500,
     "trade": null
   },
@@ -369,7 +325,7 @@
     "trade": null
   },
   "ENA_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1798507800,
     "trade": null
   },
@@ -394,7 +350,7 @@
     "trade": null
   },
   "BLESS_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1798540200,
     "trade": {
       "side": -1,
@@ -465,7 +421,7 @@
     "trade": null
   },
   "UNI_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1798531200,
     "trade": {
       "side": 1,
@@ -496,7 +452,7 @@
     "trade": null
   },
   "INIT_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1797932700,
     "trade": {
       "side": -1,
@@ -512,7 +468,7 @@
     }
   },
   "ICNT_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1798411500,
     "trade": null
   },
@@ -527,7 +483,7 @@
     "trade": null
   },
   "SPX500_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1798302600,
     "trade": null
   },
@@ -547,7 +503,7 @@
     "trade": null
   },
   "FRAX_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1798508700,
     "trade": null
   },
@@ -572,7 +528,7 @@
     "trade": null
   },
   "SKYAI_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1798463700,
     "trade": null
   },
@@ -617,12 +573,12 @@
     "trade": null
   },
   "VVV_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1798442100,
     "trade": null
   },
   "HOME_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1798539300,
     "trade": {
       "side": 1,
@@ -643,7 +599,7 @@
     "trade": null
   },
   "PUMPFUN_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1798534800,
     "trade": {
       "side": 1,
@@ -709,7 +665,7 @@
     "trade": null
   },
   "MAGMA_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1798332300,
     "trade": null
   },
@@ -719,7 +675,7 @@
     "trade": null
   },
   "COPPER_USDT": {
-    "last": 1798544700,
+    "last": 1798545600,
     "last_entry": 1798530300,
     "trade": null
   }
